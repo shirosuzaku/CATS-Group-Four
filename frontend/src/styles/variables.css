@@ -1,0 +1,19 @@
+:root {
+    --bg: #0b0d10;
+    --panel: #0f1215;
+  
+    --glass-1: rgba(255, 255, 255, 0.03);
+    --glass-2: rgba(255, 255, 255, 0.05);
+  
+    --text: #f3ede5;
+    --muted: rgba(255,255,255,0.6);
+  
+    --accent: #d9a93a;
+    --accent-2: #b88724;
+  
+    --radius: 4px; /* SHARP */
+    --glass-border: rgba(255,255,255,0.06);
+  
+    --shadow: 0 4px 18px rgba(0,0,0,0.6);
+  }
+  

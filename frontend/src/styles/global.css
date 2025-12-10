@@ -1,0 +1,204 @@
+* {
+    box-sizing: border-box;
+  }
+  
+  body {
+    margin: 0;
+    font-family: Inter, sans-serif;
+    background: linear-gradient(180deg, var(--bg), #050607);
+    color: var(--text);
+  }
+  
+  .app-container {
+    padding: 24px;
+    max-width: 1180px;
+    margin: auto;
+  }
+  
+  /* Navbar -------------------------------------------------------------- */
+  
+  .nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 14px 24px;
+    background: var(--glass-1);
+    border-bottom: 1px solid var(--glass-border);
+    backdrop-filter: blur(8px);
+    box-shadow: var(--shadow);
+  }
+  
+  .brand {
+    font-weight: 800;
+    font-size: 20px;
+    letter-spacing: 1px;
+    color: var(--accent);
+    text-decoration: none;
+  }
+  
+  .nav-right {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+  }
+  
+  .nav-link {
+    text-decoration: none;
+    color: var(--muted);
+  }
+  
+  /* Buttons -------------------------------------------------------------- */
+  
+  .btn {
+    background: linear-gradient(180deg, var(--accent), var(--accent-2));
+    border: none;
+    color: #0d0d0d;
+    padding: 8px 16px;
+    font-weight: 600;
+    border-radius: var(--radius);
+    cursor: pointer;
+  }
+  
+  .btn.small {
+    padding: 6px 10px;
+  }
+  
+  .btn.ghost {
+    background: transparent;
+    color: var(--accent);
+    border: 1px solid rgba(217,169,58,0.2);
+  }
+  
+  /* Glass panels -------------------------------------------------------------- */
+  
+  .glass-panel {
+    padding: 18px;
+    background: var(--glass-1);
+    border-radius: var(--radius);
+    border: 1px solid var(--glass-border);
+    backdrop-filter: blur(8px) saturate(110%);
+    box-shadow: var(--shadow);
+  }
+  
+  /* Layout -------------------------------------------------------------- */
+  
+  .page {
+    margin-top: 24px;
+  }
+  
+  .page.grid {
+    display: grid;
+    grid-template-columns: 1fr 300px;
+    gap: 20px;
+  }
+  
+  .center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 70vh;
+  }
+  
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 14px;
+  }
+  
+  /* Ekub Cards ---------------------------------------------------------- */
+  
+  .ekub-card-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 6px;
+  }
+  
+  .badge {
+    padding: 4px 8px;
+    font-size: 12px;
+    color: var(--muted);
+    background: rgba(255,255,255,0.05);
+  }
+  
+  /* Forms --------------------------------------------------------------- */
+  
+  label {
+    font-size: 13px;
+    color: var(--muted);
+    display: block;
+  }
+  
+  input, textarea, select {
+    width: 100%;
+    margin-top: 6px;
+    margin-bottom: 10px;
+    padding: 10px;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.08);
+    color: var(--text);
+    border-radius: var(--radius);
+    font-family: inherit;
+  }
+
+  input:focus, textarea:focus, select:focus {
+    outline: none;
+    border-color: var(--accent);
+    background: rgba(255,255,255,0.08);
+  }
+
+  .btn:hover:not(:disabled) {
+    opacity: 0.9;
+    transform: translateY(-1px);
+  }
+
+  .btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+
+  .ekub-card-footer {
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 1px solid rgba(255,255,255,0.05);
+  }
+
+  h1, h2, h3 {
+    margin-top: 0;
+  }
+
+  h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+  }
+
+  h2 {
+    font-size: 24px;
+    margin-bottom: 12px;
+  }
+
+  h3 {
+    font-size: 18px;
+    margin-bottom: 8px;
+  }
+
+  .muted {
+    color: var(--muted);
+    font-size: 14px;
+  }
+
+  .sidebar {
+    position: sticky;
+    top: 24px;
+  }
+  
+  /* Responsive ---------------------------------------------------------- */
+  
+  @media (max-width: 860px) {
+    .page.grid {
+      grid-template-columns: 1fr;
+    }
+
+    .sidebar {
+      position: static;
+    }
+  }
+  
